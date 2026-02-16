@@ -23,5 +23,7 @@ run commnad --- npm start
 
 result --     JSON Server running on port 3000
 
+https://json-server-i43o.onrender.com/
+https://json-server-api.onrender.com/bestDeals
 
 
